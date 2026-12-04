@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="/docs/images/hero_banner.jpg" alt="CYBER-TWIN Logo" width="760" />
+<img src="docs/images/hero_banner.jpg" alt="CYBER-TWIN Logo" width="760" />
 
 # 🤖 CYBER-TWIN // 3D Photorealistic Robotic Arm Studio
 
