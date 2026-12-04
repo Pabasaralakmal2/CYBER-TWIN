@@ -1,5 +1,7 @@
 <div align="center">
-<img src="docs/images/hero_banner.jpg" alt="CYBER-TWIN Logo" width="760" />
+  
+<img width="1376" height="768" alt="hero_banner" src="https://github.com/user-attachments/assets/d0e9b5e6-e5b8-47ff-b3e1-58114f7a6735" />
+
   
 # 🤖 CYBER-TWIN // 3D Photorealistic Robotic Arm Studio
 
