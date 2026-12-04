@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/hero_banner.jpg" alt="CYBER-TWIN Logo" width="760" />
+<img src="/docs/images/hero_banner.jpg" alt="CYBER-TWIN Logo" width="760" />
 
 # 🤖 CYBER-TWIN // 3D Photorealistic Robotic Arm Studio
 
@@ -24,6 +24,7 @@ It supports both **live dual-hand webcam teleoperation** and an **interactive 3D
 
 ## 📸 Preview
 
+<img width="1910" height="932" alt="studio_screenshot" src="https://github.com/user-attachments/assets/72fd77f8-d0c6-4f34-96c3-f2b4a6b6172e" />
 
 
 ## 🚀 Key Features
