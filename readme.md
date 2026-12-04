@@ -1,6 +1,6 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;docs/images/hero_banner.jpg&quot; alt=&quot;CYBER-TWIN Logo&quot; width=&quot;760&quot; /&gt;
+<img src="docs/images/hero_banner.jpg" alt="CYBER-TWIN Logo" width="760" />
 
 # 🤖 CYBER-TWIN // 3D Photorealistic Robotic Arm Studio
 
@@ -14,7 +14,7 @@
 
 *Control a physically-based 3D industrial robotic arm in real time straight from your browser — zero installs, zero backend, 140+ FPS WebGL rendering.*
 
-&lt;/div&gt;
+</div>
 
 ## ✨ Overview
 
